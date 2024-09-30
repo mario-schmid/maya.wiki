@@ -1,0 +1,3 @@
+Welcome to the maya wiki!
+
+App to follow the Maya calendar days, with the opportunity to assign events, notes, tasks and alarms every day.
